@@ -1,0 +1,37 @@
+# Data files (包含敏感信息，不提交)
+data/config.json
+data/memories.db
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+
+# Virtual Environment
+env/
+venv/
+ENV/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# 打包文件
+memory-jina-*.zip
+
+# 测试
+*.db
+*.log
